@@ -1,0 +1,16 @@
+Welcome to the Text-to-Speech Progressive Web App!
+
+This is a sample text file to demonstrate the capabilities of our TTS PWA. The application can:
+
+1. Upload and parse text files with drag-and-drop functionality
+2. Display text content with statistics like word count and reading time
+3. Convert text to speech using the Web Speech API
+4. Provide playback controls including play, pause, and stop
+5. Allow customization of speech rate, pitch, and voice selection
+6. Work offline after initial installation as a Progressive Web App
+
+The application is built with Next.js 14, TypeScript, and Tailwind CSS, providing a modern and responsive user interface. It uses the Web Speech API for text-to-speech conversion, ensuring compatibility across different browsers and devices.
+
+Try uploading this file to test all the features! You can adjust the playback speed, change the voice, and control the speech synthesis with the intuitive player controls.
+
+This PWA represents Phase 1 of the development, focusing on core functionality with TXT file support and basic text-to-speech capabilities. Future phases will include support for additional file formats like PDF and DOCX, content summarization, and enhanced offline capabilities.
