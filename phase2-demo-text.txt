@@ -1,0 +1,23 @@
+Welcome to the Enhanced Text-to-Speech Experience!
+
+This is an exciting demonstration of our new contextual voice modulation system. The AI will now analyze each sentence for emotional content and adjust the voice accordingly.
+
+Are you ready to hear how different emotions sound? Let's start with some happy content! This sentence should sound cheerful and upbeat.
+
+Now, let me tell you something very serious and important. This technology represents a significant advancement in speech synthesis.
+
+OH WOW! This is absolutely AMAZING! Can you believe how expressive this sounds?
+
+I'm feeling a bit sad today... The weather has been quite gloomy, and it's affecting my mood.
+
+Wait, what did you just say? Are you telling me this actually works? That's incredible!
+
+Here are some technical details: The system analyzes sentiment scores, detects sentence types, and applies contextual modulation. It adjusts pitch for excitement, slows down for important content, and adds appropriate pauses.
+
+ATTENTION! This is a very important announcement. Please listen carefully to every word.
+
+Hmm, I wonder if this questioning tone comes through clearly? Does it sound different from a regular statement?
+
+The quick brown fox jumps over the lazy dog. This is a neutral sentence for comparison.
+
+Finally, let me express my gratitude... Thank you for testing this advanced text-to-speech system. I hope you find it as fascinating as I do!
